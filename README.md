@@ -31,7 +31,7 @@ solving real-world challenges through technology.
 </td>
 <td width="44%" valign="middle">
 
-<img src="assets/hero-laptop.png"
+<img src="assets/hero-visual.png"
      width="100%"
      alt="Futuristic laptop displaying source code in a violet and cyan engineering environment"/>
 
